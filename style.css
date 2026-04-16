@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.hero {
+  height: 200vh;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.title {
+  text-align: center;
+  margin-top: 120px;
+  letter-spacing: 12px;
+  font-size: 32px;
+  opacity: 0;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px; /* space between items */
+  margin-top: 30px;
+}
+
+.stats div {
+  opacity: 0;
+  font-size: 18px;
+  padding: 10px 20px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+}
+
+.car {
+  position: fixed;
+  bottom: 50px;
+  left: 0;
+  width: 300px;
+}
+
+.extra {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #020617;
+}
